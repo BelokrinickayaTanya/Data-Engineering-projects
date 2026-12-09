@@ -13,3 +13,5 @@ Study projects: FastAPI, RabbitMQ, Redis, Kafka, Prometeus, ETL
 **Практическая работа: метрики Prometheus в FastAPI-сервисе RSS**
 Задача: "Transport metrics" для fetch_one_feed: HTTP-статусы + исключения
 
+**ETL-пайплайн для RSS с FastAPI**
+Задача: создать  ETL-пайплайн для обработки новостей из RSS-каналов, который собирает новости из RSS-источников, очищает контент, хранит данные, предоставляет API для доступа к данным.
